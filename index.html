@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CipherVault</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container text-center">
+        <h1 class="title">CipherVault</h1>
+
+        <p class="subtitle">
+          Encrypt and decrypt messages using a secure secret key. Simple, fast,
+          and private.
+        </p>
+
+        <a href="app.html" class="btn btn-primary btn-lg mt-4 px-4">
+          Start Encrypting
+        </a>
+
+        <div class="scroll-hint">Scroll to explore</div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section">
+      <div class="container text-center">
+        <h2 class="section-title">Why CipherVault?</h2>
+
+        <div class="row g-4 mt-4 align-items-stretch">
+          <div class="col-12 col-md-4 d-flex">
+            <div class="glass p-4 w-100 feature-card">
+              <h5>🔐 Secure</h5>
+              <p>Messages are encrypted using a secret key system.</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4 d-flex">
+            <div class="glass p-4 w-100 feature-card">
+              <h5>⚡ Fast</h5>
+              <p>Instant encryption and decryption with no delay.</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4 d-flex">
+            <div class="glass p-4 w-100 feature-card">
+              <h5>🧠 Simple</h5>
+              <p>Just enter text and a key. No complexity.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section">
+      <div class="container text-center">
+        <h2 class="section-title">How it works</h2>
+
+        <div class="glass how-box mx-auto mt-4 p-4">
+          <p>1. Enter your message</p>
+          <p>2. Choose a secret key</p>
+          <p>3. Encrypt or decrypt using the same key</p>
+
+          <hr class="divider" />
+
+          <p class="warning">
+            ⚠ If you lose your key, your message cannot be recovered.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="container text-center">
+        <h2>Ready to secure your messages?</h2>
+
+        <a href="app.html" class="btn btn-primary btn-lg mt-3 px-4">
+          Start Encrypting
+        </a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>CipherVault © 2026</footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.2.0/crypto-js.min.js"></script>
+  </body>
+</html>
